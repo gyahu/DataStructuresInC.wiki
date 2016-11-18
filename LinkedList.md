@@ -4,8 +4,8 @@ The LinkedList Data Structure is the concatenation of several nodes, but only th
 * get(index): It returns the value in the specified index.
 * getFirst(): It returns the value in the first position.
 * getLast(): It returns the value in the last position.
-* remove(index): It removes the value in index, and corrects the pointers.
-* remove(value): It removes the first appearance of value in the LinkedList.
+* removeByIndex(index): It removes the value in index, and corrects the pointers.
+* removeByValue(value): It removes the first appearance of value in the LinkedList.
 * contains(value): It returns if the value is in the LinkedList.
 * repetitions(value): It returns the amount of appearances of value in the LinkedList.
 * clear(): It removes all values of the LinkedList.
