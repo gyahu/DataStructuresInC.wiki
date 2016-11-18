@@ -3,7 +3,9 @@ To be honest, I hope no one sees this. I'm doing this only to start getting the 
 
 The initial Data Structures tu implement are:
 * [ArrayList](https://github.com/gyahu/DataStructuresInC/wiki/ArrayList)
-* LinkedList
+* [LinkedList](https://github.com/gyahu/DataStructuresInC/wiki/LinkedList)
 * Set
 * HashTable
 * HashMap
+* Stack
+* Queue
