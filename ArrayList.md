@@ -2,7 +2,7 @@ The ArrayList Data Structure is basically an Array, but it can dynamically modif
 The expected included methods are:
 * newArrayList(): It allocates the required memory for the ArrayList.
 * add(value): It inserts value in the first available index of the array.
-* add(index, value): It inserts value in the specified index. If the index is unavailable, it returns the used index.
+* addByIndex(index, value): It inserts value in the specified index. If the index is unavailable, it returns the used index.
 * contains(value): It returns if the value is in the ArrayList.
 * removeByIndex(index): It removes the value found in index.
 * removeByValue(value): It removes the first appearance of the value.
